@@ -270,3 +270,10 @@ p.content-desc {
 }
 
 
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: aliceblue;
+}
+html{
+    scroll-behavior: smooth;
+}
